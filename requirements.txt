@@ -1,0 +1,7 @@
+streamlit
+pdfplumber
+python-docx
+textblob
+transformers
+torch
+sentencepiece
